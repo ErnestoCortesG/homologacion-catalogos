@@ -1,0 +1,59 @@
+catalogo_base:
+  ruta: data/input/catalogo_base.xlsx
+  hoja: Catalogo
+  columnas:
+    clave: ClaveBase
+    marca: Marca
+    submarca: Submarca
+    version: Version
+    anio: Modelo
+    
+
+aseguradoras:
+  qualitas:
+    nombre: Qualitas
+    ruta: data/input/qualitas.xlsx
+    hoja: Sheet1
+    columnas:
+      clave: CLAVE_QUALITAS
+      marca: MARCA
+      submarca: SUBMARCA
+      anio: MODELO
+      version: DESCRIPCION
+      
+      
+
+  gnp:
+    nombre: GNP
+    ruta: data/input/gnp.xlsx
+    hoja: Hoja1
+    columnas:
+      marca: Marca
+      submarca: Submarca
+      version: Descripcion
+      anio: Modelo
+      clave: Clave
+
+  axa:
+    nombre: AXA
+    ruta: data/input/axa.xlsx
+    hoja: AUTOS
+    columnas:
+      marca: marca
+      submarca: submarca
+      version: version
+      anio: anio
+      clave: id_axa
+
+matching:
+  umbral_alto: 80
+  umbral_medio: 75
+  umbral_bajo: 60
+  max_candidatos: 3
+
+db:
+  ruta: data/homologacion.db
+
+reporte:
+  ruta: data/output/reporte_gerencial.html
+  titulo: "Reporte de Homologación de Catálogos de Autos"
